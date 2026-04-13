@@ -1,6 +1,6 @@
-streamlit==1.45.0
+streamlit
 pandas
 openai
-chromadb==0.6.3
+chromadb==1.5.7
 sentence-transformers
-vanna
+vanna==0.7.4
