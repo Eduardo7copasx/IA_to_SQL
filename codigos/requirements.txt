@@ -4,3 +4,4 @@ openai
 chromadb==1.5.7
 sentence-transformers
 vanna==0.7.4
+protobuf==3.20.3
